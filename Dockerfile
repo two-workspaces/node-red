@@ -1,4 +1,4 @@
-FROM nodered/node-red:5.0.10
+FROM nodered/node-red:5.0.11
 
 # The entrypoint starts as root to hand the Railway volume to node-red, then drops to
 # that user with su-exec.
